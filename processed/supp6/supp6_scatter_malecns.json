@@ -1,0 +1,35 @@
+{
+ "key": "malecns",
+ "name": "male CNS v1.0 (whole CNS)",
+ "n_cells": 164587,
+ "n_pairs": 7998000,
+ "first_order": {
+  "obs": 0.6443966058156083,
+  "any": 0.0021956156138752273,
+  "neuropil": 0.19369559749877788,
+  "transmitter": 0.17175750369292758,
+  "type": 0.3048224338143641,
+  "check_any": 0.0021956156138752273
+ },
+ "second_order": {
+  "obs": 0.35652881070117215,
+  "graded_obs": 0.38371603256018744,
+  "any": 0.04375516806228397,
+  "graded_any": 0.17505758120671983,
+  "neuropil": 0.29199152881554835,
+  "graded_neuropil": 0.36765563072355434,
+  "transmitter": 0.09192368296252698,
+  "graded_transmitter": 0.15738876046408992,
+  "type": 0.32411739639902765,
+  "graded_type": 0.385194622725851,
+  "check_any": 0.04375516806228397,
+  "check_graded_any": 0.17505758120671983,
+  "check_neuropil": 0.29199152881554835,
+  "check_graded_neuropil": 0.36765563072355434,
+  "check_transmitter": 0.09192368296252698,
+  "check_graded_transmitter": 0.15738876046408992,
+  "check_type": 0.32411739639902765,
+  "check_graded_type": 0.385194622725851,
+  "check_obs": 0.35652881070117215
+ }
+}

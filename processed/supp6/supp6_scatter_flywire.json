@@ -1,0 +1,35 @@
+{
+ "key": "flywire",
+ "name": "FlyWire v783 (whole brain)",
+ "n_cells": 139255,
+ "n_pairs": 7998000,
+ "first_order": {
+  "obs": 0.7435073596955741,
+  "any": 0.003428093193916415,
+  "neuropil": 0.2955806678582925,
+  "transmitter": 0.051831039330324624,
+  "type": 0.3360479487532547,
+  "check_any": 0.003428093193916415
+ },
+ "second_order": {
+  "obs": 0.4156479766073983,
+  "graded_obs": 0.43998322095646136,
+  "any": 0.04508345048312607,
+  "graded_any": 0.20389447018102175,
+  "neuropil": 0.2986129901281985,
+  "graded_neuropil": 0.32284930590098476,
+  "transmitter": 0.0778828074721045,
+  "graded_transmitter": 0.07527145278351738,
+  "type": 0.33554346067981794,
+  "graded_type": 0.3432065766764606,
+  "check_any": 0.04508345048312607,
+  "check_graded_any": 0.20389447018102175,
+  "check_neuropil": 0.2986129901281985,
+  "check_graded_neuropil": 0.32284930590098476,
+  "check_transmitter": 0.0778828074721045,
+  "check_graded_transmitter": 0.07527145278351738,
+  "check_type": 0.33554346067981794,
+  "check_graded_type": 0.3432065766764606,
+  "check_obs": 0.4156479766073983
+ }
+}

@@ -1,0 +1,21 @@
+# ---- OS and editor clutter
+.DS_Store
+Thumbs.db
+._*
+.claude/
+.vscode/
+.idea/
+
+# ---- Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- input data: downloaded by the user, never committed (see README.md)
+/data/
+
+# ---- simulation output: checkpoints, reproducible from code/
+/runs/
+*.pth

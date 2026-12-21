@@ -1,0 +1,106 @@
+{
+ "test": "two-sided Wilcoxon signed-rank, paired by seed, at 5 hidden layers, Holm over each panel's two",
+ "ref": "aligned",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "panels": {
+  "steps to 90% accuracy": [
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "scrambled",
+    "diff": -0.4100187832447942,
+    "ref_higher": 0,
+    "n": 10,
+    "p": 0.001953125,
+    "p_holm": 0.00390625
+   },
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "matched",
+    "diff": -0.13571960241928194,
+    "ref_higher": 0,
+    "n": 10,
+    "p": 0.001953125,
+    "p_holm": 0.00390625
+   }
+  ],
+  "MNIST": [
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "scrambled",
+    "diff": 0.48100000000000165,
+    "ref_higher": 10,
+    "n": 10,
+    "p": 0.001953125,
+    "p_holm": 0.00390625
+   },
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "matched",
+    "diff": -0.05199999999999818,
+    "ref_higher": 5,
+    "n": 10,
+    "p": 0.607421875,
+    "p_holm": 0.607421875
+   }
+  ],
+  "USPS, no training": [
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "scrambled",
+    "diff": 2.127553562531142,
+    "ref_higher": 9,
+    "n": 10,
+    "p": 0.00390625,
+    "p_holm": 0.0078125
+   },
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "matched",
+    "diff": 1.1908320876930703,
+    "ref_higher": 6,
+    "n": 10,
+    "p": 0.12890625,
+    "p_holm": 0.12890625
+   }
+  ],
+  "FashionMNIST probe": [
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "scrambled",
+    "diff": 5.873001217842102,
+    "ref_higher": 10,
+    "n": 10,
+    "p": 0.001953125,
+    "p_holm": 0.00390625
+   },
+   {
+    "depth": 5,
+    "ref": "aligned",
+    "arm": "matched",
+    "diff": 0.6940001249313354,
+    "ref_higher": 7,
+    "n": 10,
+    "p": 0.712890625,
+    "p_holm": 0.712890625
+   }
+  ]
+ }
+}
